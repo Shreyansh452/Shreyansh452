@@ -42,7 +42,6 @@ A multimodal RAG chatbot supporting document, audio, and video ingestion with na
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyansh452&layout=compact)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Shreyansh452)
 
 ---
 
