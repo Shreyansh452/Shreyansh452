@@ -14,7 +14,6 @@ A multimodal RAG chatbot supporting document, audio, and video ingestion with na
 - **Interface:** Gradio, deployed live on Hugging Face Spaces
 
 🔗 [Live Demo](https://huggingface.co/spaces/mshreyansh452/anychat-ai) &nbsp;|&nbsp; [Source Code](https://github.com/Shreyansh452/anychat-ai)
-
 ---
 
 ### 🛠 What I Work With
@@ -27,6 +26,11 @@ A multimodal RAG chatbot supporting document, audio, and video ingestion with na
 
 **Currently Applying**
 Agentic AI architectures, MCP-based tool integration, and evaluation methods for LLM pipelines in production settings.
+
+---
+
+### 📊 GitHub Stats
+[![Shreyansh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Shreyansh452&show_icons=true&theme=default)](https://github.com/Shreyansh452)
 
 ---
 
